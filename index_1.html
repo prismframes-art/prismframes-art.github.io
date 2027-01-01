@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prism Frames</title>
+<meta name="claude:search" content="Website for Prism Frames, a seller of unusual posters and frames. Visitors browse a sample collection, build an order list, request an appointment and write a review, each sent through WhatsApp. Elegant gallery look in deep green and brass.">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+/* gallery wall: hero, hung collection, then enquiry forms */
+:root{color-scheme:dark;--wall:#14231f;--panel:#1b2f29;--ivory:#eee8da;--muted:#a9b5ac;--brass:#c5a366;--d:'Cormorant Garamond',Georgia,serif;--b:Jost,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--wall);color:var(--ivory);font:300 17px/1.65 var(--b)}
+h1,h2,h3{font-family:var(--d);font-weight:500;line-height:1.1;text-wrap:balance;margin:0 0 .4em}
+h2{font-size:2.5rem}h3{font-size:1.5rem}a{color:var(--brass)}
+.w{max-width:1080px;margin:auto;padding:0 20px}section{padding:64px 0;border-top:1px solid #c5a36640}
+.btn{display:inline-block;font:400 1rem var(--b);background:var(--brass);color:var(--wall);border:1px solid var(--brass);padding:11px 22px;text-decoration:none;cursor:pointer}
+.btn.o{background:none;color:var(--brass)}:focus-visible{outline:2px solid var(--ivory);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px;padding-top:20px;padding-bottom:20px}
+nav b{font:500 1.6rem var(--d)}nav div{display:flex;gap:18px;flex-wrap:wrap}nav a{text-decoration:none;color:var(--ivory)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:72px}
+h1{font-size:clamp(2.8rem,7vw,5rem)}h1 i{color:var(--brass)}
+.fr{background:#eee8da;padding:18px;border:10px solid #0b0f0e;box-shadow:0 24px 40px #0008}.fr svg{display:block;width:100%;height:auto}
+.hero .fr{max-width:340px;justify-self:center;width:100%;transform:rotate(2deg)}
+@media(max-width:720px){.hero{grid-template-columns:1fr}}
+</style>
+<nav class="w"><img class="badge" src="badge.jpg" alt="Prism Frames logo"><b>Prism Frames</b><div><a href="#collection">Collection</a><a href="#sizes">Sizes</a><a href="#book">Appointment</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></div></nav>
+<div class="w banner"><img src="logo.jpg" alt="Prism Frames. Art that defines luxury. Premium frames, stunning posters, affordable prices."></div>
+<header class="w hero">
+<div><h1>Gallery luxury, <i>at everyday prices.</i></h1>
+<p>Posters and frames far from ordinary, for walls that should say something. Choose a piece from the collection, or tell us your idea and we will talk it through.</p>
+<a class="btn" href="#collection">See the collection</a> <a class="btn o" href="https://wa.me/918434559355" target="_blank" rel="noopener">WhatsApp us</a></div>
+<div class="fr"><svg viewBox="0 0 300 380" role="img" aria-label="Abstract poster of an arch and a sun"><path fill="#c8553d" d="M0 0h300v380H0z"/><circle cx="150" cy="130" r="62" fill="#f0c05a"/><path d="M50 380V230a100 100 0 01200 0v150z" fill="#1f3a5f"/><path d="M95 380V240a55 55 0 01110 0v140z" fill="#eee8da"/></svg></div>
+</header>
+<div class="w strip"><div><h3>Far from ordinary</h3><p>Pieces chosen to start a conversation.</p></div><div><h3>Made around you</h3><p>Bring an idea and we will talk it through.</p></div><div><h3>Personal service</h3><p>Order and ask questions directly on WhatsApp.</p></div></div>
+<style>
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:40px 28px}
+.it{display:flex;flex-direction:column;align-items:flex-start}.it .fr{width:100%;margin-bottom:20px;padding:12px;border-width:7px}.it p{margin:0 0 12px;color:var(--muted)}
+#cart{margin-top:40px;background:var(--panel);padding:24px}
+</style>
+<section id="collection"><div class="w"><h2>The collection</h2><p>Sample designs for now. Real photos and prices will replace them.</p>
+<div class="grid" id="grid"></div>
+</div></section>
+<style>
+form{display:grid;gap:14px;max-width:520px}label{display:grid;gap:4px}
+input,select,textarea{font:inherit;color:var(--ivory);background:var(--panel);border:1px solid #c5a36680;padding:10px;width:100%}
+form .btn{justify-self:start}.note{color:var(--brass);margin:0}
+</style>
+<style>
+#sizes .w{text-align:center}#sf{max-width:720px}#sizeopts{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.sz{position:relative;text-align:center;border:1px solid #cdb07a66;padding:14px 8px;cursor:pointer;gap:0}
+.sz input{position:absolute;opacity:0}.sz b{font:500 1.8rem var(--d);color:var(--brass)}.sz span{color:var(--muted);font-size:.85rem}
+.sz:has(:checked){border-color:var(--brass);background:#cdb07a26;box-shadow:inset 0 0 0 1px var(--brass)}.sz:has(:focus-visible){outline:2px solid var(--ivory)}
+#custom{display:grid;grid-template-columns:1fr 1fr;gap:14px}#custom label:last-child{grid-column:1/-1}
+</style>
+<section id="sizes"><div class="w"><h2>Choose your size</h2><p>For posters and frames. Pick a design, then a standard size or your own.</p>
+<form id="sf"><label>Design<select id="design"></select></label><div class="tg" id="kind"><button type="button" data-k="frame" aria-pressed="true">Frame</button><button type="button" data-k="poster" aria-pressed="false">Poster</button></div><p class="hint">Drag a preview sideways to rotate it. Tap a size name to choose it.</p><div id="sizeopts"><div class="card" data-s="A1" data-w="59.4" data-h="84.1"><label class="sz"><input type="radio" name="size" value="A1"><b>A1</b><span>59.4 × 84.1 cm<br>(23.4 × 33.1 inch)</span></label>
+<div class="stage" tabindex="0" role="img" aria-label="A1 3D preview. Drag sideways to rotate."><div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tg"><button type="button" data-a="move" aria-pressed="false">Move</button><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="reset">Reset</button></div></div><div class="card" data-s="A2" data-w="42" data-h="59.4"><label class="sz"><input type="radio" name="size" value="A2"><b>A2</b><span>42 × 59.4 cm<br>(16.5 × 23.4 inch)</span></label>
+<div class="stage" tabindex="0" role="img" aria-label="A2 3D preview. Drag sideways to rotate."><div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tg"><button type="button" data-a="move" aria-pressed="false">Move</button><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="reset">Reset</button></div></div><div class="card" data-s="A3" data-w="29.7" data-h="42"><label class="sz"><input type="radio" name="size" value="A3"><b>A3</b><span>29.7 × 42 cm<br>(11.7 × 16.5 inch)</span></label>
+<div class="stage" tabindex="0" role="img" aria-label="A3 3D preview. Drag sideways to rotate."><div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tg"><button type="button" data-a="move" aria-pressed="false">Move</button><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="reset">Reset</button></div></div><div class="card" data-s="A4" data-w="21" data-h="29.7"><label class="sz"><input type="radio" name="size" value="A4" checked><b>A4</b><span>21 × 29.7 cm<br>(8.3 × 11.7 inch)</span></label>
+<div class="stage" tabindex="0" role="img" aria-label="A4 3D preview. Drag sideways to rotate."><div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tg"><button type="button" data-a="move" aria-pressed="false">Move</button><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="reset">Reset</button></div></div><div class="card" data-s="A5" data-w="14.8" data-h="21"><label class="sz"><input type="radio" name="size" value="A5"><b>A5</b><span>14.8 × 21 cm<br>(5.8 × 8.3 inch)</span></label>
+<div class="stage" tabindex="0" role="img" aria-label="A5 3D preview. Drag sideways to rotate."><div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tg"><button type="button" data-a="move" aria-pressed="false">Move</button><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="reset">Reset</button></div></div><div class="card" data-s="Custom" data-w="0" data-h="0"><label class="sz"><input type="radio" name="size" value="Custom"><b>Custom</b><span>Your own size</span></label>
+<div class="stage" tabindex="0" role="img" aria-label="Custom 3D preview. Drag sideways to rotate."><div class="box"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+<div class="tg"><button type="button" data-a="move" aria-pressed="false">Move</button><button type="button" data-a="in" aria-label="Zoom in">+</button><button type="button" data-a="out" aria-label="Zoom out">−</button><button type="button" data-a="reset">Reset</button></div></div></div>
+<div id="custom" hidden><label>Width<input id="cw" type="number" min="1" step="any"></label><label>Height<input id="ch" type="number" min="1" step="any"></label><label>Unit<select id="cu"><option>inch</option><option>cm</option></select></label></div>
+<button class="btn">Add to order</button><p class="note" id="so"></p></form>
+<div id="cart"><h3>Your order</h3><p id="list">Nothing added yet.</p><a class="btn" id="order" target="_blank" rel="noopener" hidden>Send order on WhatsApp</a> <button class="btn o" id="clear" hidden>Clear order</button></div></div></section>
+<section id="book"><div class="w"><h2>Book an appointment</h2><p>Discuss a custom poster or choose a frame with us. We confirm the time on WhatsApp.</p>
+<form id="bf"><label>Your name<input id="bn" required></label><label>Preferred date<input id="bd" type="date" required></label><label>Preferred time<input id="bt" type="time" required></label><label>What would you like to discuss?<textarea id="bm" rows="3"></textarea></label><button class="btn">Prepare request</button><p class="note" id="bo"></p></form></div></section>
+<style>
+#past .w{text-align:center}#cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:24px;margin-top:28px}
+#cards blockquote{margin:0;padding:28px;background:var(--panel);border:1px solid #d4b27255}#cards b{color:var(--brass);font-weight:400}
+</style>
+<section id="past"><div class="w"><h2>What our customers say</h2><div id="cards"></div></div></section>
+<section id="reviews"><div class="w"><h2>Write a review</h2><p>Bought from us? Tell us how it looks on your wall.</p>
+<form id="rf"><label>Your name<input id="rn" required></label><label>Rating<select id="rr"><option value="5">5 stars</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></label><label>Your review<textarea id="rm" rows="4" required></textarea></label><button class="btn">Prepare review</button><p class="note" id="ro"></p></form></div></section>
+<section id="contact"><div class="w"><h2>Contact</h2><p>Call or WhatsApp: <a href="tel:+918434559355">+91 84345 59355</a></p><a class="btn" href="https://wa.me/918434559355" target="_blank" rel="noopener">Start a chat</a></div></section>
+<script>
+const $=i=>document.getElementById(i),wa=t=>'https://wa.me/918434559355?text='+encodeURIComponent(t);
+const art=[
+['Quiet Geometry','Bold shapes, slim black frame','<path fill="#e9dfc8" d="M0 0h200v250H0z"/><circle cx="80" cy="90" r="50" fill="#1f3a5f"/><path d="M60 220L130 90l50 130z" fill="#c8553d"/>'],
+['Night Tide','Layered waves in deep blue','<path fill="#14213d" d="M0 0h200v250H0z"/><circle cx="140" cy="60" r="28" fill="#eee8da"/><path d="M0 150q50-40 100 0t100 0v100H0z" fill="#3d6a8a"/><path d="M0 190q50-40 100 0t100 0v60H0z" fill="#7fa6b5"/>'],
+['Split Sun','A two-part statement piece','<path fill="#f0c05a" d="M0 0h200v250H0z"/><path d="M30 120a70 70 0 01140 0z" fill="#c8553d"/><path d="M30 135a70 70 0 00140 0z" fill="#5b2333"/>'],
+['Soft Grid','Colour blocks for a study or cafe','<path fill="#eee8da" d="M0 0h200v250H0z"/><path fill="#8a9a5b" d="M15 15h80v130H15z"/><path fill="#d98c6a" d="M105 15h80v70h-80z"/><path fill="#1f3a5f" d="M105 95h80v140h-80z"/><path fill="#f0c05a" d="M15 155h80v80H15z"/>'],
+['Your Idea','A custom poster made around you','<path fill="#20302b" d="M0 0h200v250H0z"/><path d="M100 70v110M45 125h110" stroke="#c5a366" stroke-width="6"/>'],
+['Arch Study','Calm arches, warm tones','<path fill="#5b2333" d="M0 0h200v250H0z"/><path d="M30 250V110a70 70 0 01140 0v140z" fill="#d98c6a"/><path d="M65 250V125a35 35 0 0170 0v125z" fill="#eee8da"/>']];
+let cart=[];try{cart=JSON.parse(localStorage.getItem('ot'))||[]}catch(e){}
+$('grid').innerHTML=art.map((a,i)=>`<article class="it"><div class="fr"><svg viewBox="0 0 200 250" role="img" aria-label="${a[0]}">${a[2]}</svg></div><h3>${a[0]}</h3><p>${a[1]}<br>Price on request</p><button class="btn o" data-i="${i}">Choose size</button></article>`).join('');
+function draw(){const c={};cart.forEach(n=>c[n]=(c[n]||0)+1);const t=Object.entries(c).map(([n,q])=>q+' × '+n).join(', ');
+$('list').textContent=t||'Nothing added yet.';$('order').hidden=$('clear').hidden=!t;$('order').href=wa('Hello Prism Frames, I would like to order: '+t);try{localStorage.setItem('ot',JSON.stringify(cart))}catch(e){}}
+$('design').innerHTML=art.map(a=>`<option>${a[0]}</option>`).join('');
+$('grid').onclick=e=>{const i=e.target.dataset.i;if(i!==undefined){$('design').value=art[i][0];$('so').textContent='';document.querySelector('a[href="#sizes"]').click()}};
+$('sizeopts').onchange=e=>{const c=e.target.value==='Custom';$('custom').hidden=!c;$('cw').required=$('ch').required=c};
+$('sf').onsubmit=e=>{e.preventDefault();let z=document.querySelector('[name=size]:checked').value;if(z==='Custom')z=`Custom ${$('cw').value} × ${$('ch').value} ${$('cu').value}`;cart.push(`${$('design').value} (${z})`);draw();$('so').textContent='Added to your order below.'};
+$('clear').onclick=()=>{cart=[];draw()};draw();
+// Real customer reviews only, with their permission: {name:'', stars:5, text:''}
+const reviews=[];
+if(!reviews.length)$('cards').textContent='Customer reviews will appear here soon. Bought from us? Yours could be the first one shown.';
+reviews.forEach(v=>{const q=document.createElement('blockquote');[['b','★'.repeat(v.stars)],['p',v.text],['cite',v.name]].forEach(([t,x])=>{const el=document.createElement(t);el.textContent=x;q.append(el)});$('cards').append(q)});
+function send(form,out,text){$(form).onsubmit=e=>{e.preventDefault();const p=$(out);p.textContent='Ready. ';const a=document.createElement('a');a.href=wa(text());a.target='_blank';a.rel='noopener';a.textContent='Send it on WhatsApp';p.append(a)}}
+send('bf','bo',()=>`Appointment request from ${$('bn').value}, ${$('bd').value} at ${$('bt').value}. ${$('bm').value}`);
+send('rf','ro',()=>`Review from ${$('rn').value}: ${$('rr').value}/5. ${$('rm').value}`);
+</script>
+<style>
+:root{--wall:#0c1512;--panel:#13211d;--ivory:#f4efe2;--brass:#d4b272}
+body{background:radial-gradient(900px 600px at 75% 0,#27453a,transparent 70%),var(--wall)}
+nav{border-bottom:1px solid #d4b27255}nav b{letter-spacing:.04em;color:var(--brass)}nav a:hover{color:var(--brass)}
+h2{font-size:clamp(2.4rem,5vw,3.4rem)}section{padding:88px 0;border-color:#d4b27233}
+.hero{padding-top:72px;padding-bottom:96px}
+.fr{background:#f7f3ea;border:12px solid #070908;outline:1px solid var(--brass);box-shadow:0 40px 60px -15px #000c,inset 0 0 0 1px #0002;position:relative}
+.fr svg{box-shadow:0 0 0 1px #0003,0 2px 8px #0003}
+.hero .fr{padding:34px;transform:none;box-shadow:0 -30px 90px -20px #f5dca055,0 50px 70px -20px #000}
+.it .fr{padding:22px;transition:transform .4s}.it:hover .fr{transform:translateY(-8px)}
+.it{align-items:center;text-align:center}
+.btn{background:linear-gradient(135deg,#ecd59e,#b8914f);letter-spacing:.03em;padding:14px 28px}.btn.o{background:none}.btn:hover{filter:brightness(1.15)}
+.strip{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;text-align:center;padding-top:36px;padding-bottom:36px;border-top:1px solid #d4b27255}
+.strip h3{color:var(--brass);font-style:italic}.strip p{margin:0;color:var(--muted)}
+#collection>.w>h2,#collection>.w>p{text-align:center}
+</style>
+<style>
+:root{--wall:#0b100e;--panel:#111a17;--brass:#cdb07a;--muted:#b3b8ad}
+body{background:radial-gradient(1000px 700px at 75% 0,#1f3a30,transparent 70%),var(--wall);font-size:17px;letter-spacing:.01em}
+nav{justify-content:center!important;flex-direction:column;align-items:center;padding:28px 20px 18px}
+nav b{font-size:1.8rem;letter-spacing:.34em;text-transform:uppercase;text-align:center}
+nav div{justify-content:center}nav a{font-size:.95rem;letter-spacing:.08em}
+h1{font-size:clamp(3rem,7vw,5.6rem);line-height:1.02}h1 i{display:block}
+section{padding:112px 0}
+h2::after{content:"";display:block;width:72px;height:7px;margin:20px auto 0;border-block:1px solid var(--brass)}
+#book .w,#reviews .w,#contact .w{text-align:center}
+form{margin:36px auto 0;text-align:left;padding:36px;border:1px solid var(--brass);outline:1px solid #cdb07a55;outline-offset:8px;background:var(--panel)}
+form .btn{justify-self:center}
+input,select,textarea{background:transparent;border:0;border-bottom:1px solid #cdb07a88;padding:10px 0}select option{background:var(--panel)}
+.btn{border-radius:0;text-transform:uppercase;font-size:.82rem;letter-spacing:.18em;padding:16px 30px;margin-bottom:6px}
+.wall3{display:grid;grid-template-columns:1fr 1.7fr;gap:20px;align-items:center}
+.wall3 .main{grid-column:2;grid-row:1/3;max-width:none}.wall3 .fr{transform:none;padding:16px;border-width:8px;width:100%}.wall3 .main{padding:28px;border-width:12px}
+.strip{border-block:1px solid #cdb07a55;margin-block:0}
+#cart{border:1px solid #cdb07a55;text-align:center;margin-top:72px}
+.grid{gap:72px 44px}.it h3{font-size:1.8rem;font-style:italic}
+footer{text-align:center;padding:56px 20px;border-top:1px solid #cdb07a55;font:500 1.1rem var(--d);letter-spacing:.3em;text-transform:uppercase;color:var(--brass)}
+</style>
+<style>[hidden]{display:none!important}@media(max-width:600px){nav b{font-size:1.35rem;letter-spacing:.2em}section{padding:80px 0}form{padding:24px}}</style>
+<footer>Prism Frames</footer>
+<script>
+{const h=document.querySelector('.hero'),m=h.querySelector('.fr'),w=document.createElement('div');w.className='wall3';m.classList.add('main');h.append(w);
+const f=document.querySelectorAll('#grid .fr');[f[1],f[5]].forEach(x=>w.append(x.cloneNode(true)));w.append(m)}
+</script>
+<style>
+html,body{height:100%}body{display:flex;flex-direction:column;overflow:hidden}
+nav.w{flex:none;width:100%;padding-top:14px;padding-bottom:10px}
+#deck{flex:1;min-height:0;display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scrollbar-width:none}#deck::-webkit-scrollbar{display:none}
+.page{flex:0 0 100%;min-width:0;overflow-y:auto;scroll-snap-align:start;scroll-snap-stop:always}
+.page section{padding:48px 0;border-top:0}
+.hero{padding-top:32px!important;padding-bottom:40px!important}
+#bar{flex:none;display:flex;justify-content:space-between;align-items:center;padding:8px 14px calc(8px + env(safe-area-inset-bottom));border-top:1px solid #cdb07a55}
+#bar button{background:none;border:1px solid #cdb07a88;color:var(--brass);font:inherit;width:48px;height:40px;cursor:pointer}#bar button:disabled{opacity:.3}
+#where{color:var(--muted);font-size:.9rem;text-align:center}
+@media(max-width:600px){nav.w{gap:4px}nav div{flex-wrap:nowrap;gap:14px}nav a{font-size:.82rem;letter-spacing:.02em}}
+nav a[aria-current]{color:var(--brass);border-bottom:1px solid var(--brass)}
+</style>
+<script>
+{const q=x=>document.querySelector(x),deck=document.createElement('main');deck.id='deck';
+const groups=[['Home',['.banner','header.hero','.strip']],['Collection',['#collection']],['Sizes',['#sizes']],['Appointment',['#book']],['Reviews',['#past','#reviews']],['Contact',['#contact','footer']]];
+const pages=groups.map(([n,els])=>{const d=document.createElement('div');d.className='page';els.forEach(x=>d.append(q(x)));deck.append(d);return d});
+const bar=document.createElement('div');bar.id='bar';bar.innerHTML='<button aria-label="Previous page">←</button><span id="where"></span><button aria-label="Next page">→</button>';
+q('nav').after(deck,bar);
+const [prev,next]=bar.querySelectorAll('button');let cur=0;
+const go=i=>deck.scrollTo({left:Math.max(0,Math.min(i,pages.length-1))*deck.clientWidth,behavior:'smooth'});
+function mark(){cur=Math.round(deck.scrollLeft/deck.clientWidth)||0;q('#where').textContent=groups[cur][0]+' · '+(cur+1)+' of '+pages.length+(cur?'':' · swipe left');prev.disabled=!cur;next.disabled=cur===pages.length-1;
+document.querySelectorAll('nav a').forEach(a=>pages[cur].querySelector(a.getAttribute('href'))?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+prev.onclick=()=>go(cur-1);next.onclick=()=>go(cur+1);deck.onscroll=mark;
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;const i=pages.findIndex(p=>p.querySelector(a.getAttribute('href')));if(i>=0){e.preventDefault();go(i)}});
+addEventListener('keydown',e=>{if(e.target.closest('input,textarea,select'))return;if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+addEventListener('resize',()=>deck.scrollLeft=cur*deck.clientWidth);mark()}
+</script>
+<style>nav b img{height:34px;vertical-align:middle;margin-right:10px;border-radius:4px}.banner{padding-top:20px}.banner img{display:block;width:100%;height:auto;border:1px solid var(--brass)}</style>
+<style>
+nav.w{display:grid!important;grid-template-columns:auto 1fr;column-gap:14px;row-gap:2px;align-items:center;justify-items:start;max-width:none;padding-left:14px}
+nav .badge{grid-row:1/3;width:84px;height:84px;border-radius:50%;object-fit:cover}
+nav b{align-self:end;text-align:left}nav div{align-self:start;justify-content:flex-start}
+@media(max-width:600px){nav.w{column-gap:10px;padding-left:10px;padding-right:8px}nav .badge{width:68px;height:68px}nav b{font-size:1.15rem}nav div{gap:9px}nav a{font-size:.74rem;letter-spacing:0}}
+</style>
+<style>nav div{flex-wrap:wrap!important}</style>
+<style>
+#sizeopts{grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px}
+.card{display:grid;gap:8px;text-align:center}.card .sz span{display:block}
+.hint{margin:0;text-align:center;color:var(--muted);font-size:.9rem}
+.tg{display:flex;justify-content:center;gap:8px}.tg button{font:inherit;font-size:.85rem;background:none;color:var(--brass);border:1px solid #cdb07a88;padding:7px 14px;min-width:42px;cursor:pointer}
+.tg button[aria-pressed=true]{background:var(--brass);color:var(--wall)}
+.stage{height:260px;overflow:hidden;touch-action:pan-y;cursor:grab;perspective:900px;position:relative;border:1px solid #cdb07a55;background:radial-gradient(circle at 50% 35%,#2d4a3f,#080c0b 75%);user-select:none}
+.box{position:absolute;left:50%;top:50%;width:0;height:0;transform-style:preserve-3d}
+.box i{position:absolute;left:0;top:0;display:block}.box svg{display:block;width:100%;height:100%;pointer-events:none}
+</style>
+<script>
+{let kind='frame';
+const cards=[...document.querySelectorAll('.card')].map(c=>{
+const stage=c.querySelector('.stage'),box=c.querySelector('.box'),f=box.children;
+let rx,ry,x,y,z,move=false,last=null;
+const home=()=>{rx=-8;ry=-28;x=y=0;z=1},pose=()=>box.style.transform=`translate3d(${x}px,${y}px,0) scale(${z}) rotateX(${rx}deg) rotateY(${ry}deg)`;
+function build(){let w=+c.dataset.w,h=+c.dataset.h;
+if(!w){const u=$('cu').value==='inch'?2.54:1;w=(+$('cw').value||12)*u;h=(+$('ch').value||18)*u}
+const k=220/Math.max(w,h,84.1),W=Math.max(w*k,8),H=Math.max(h*k,8),fr=kind==='frame',D=fr?14:2,B=fr?Math.max(3,Math.min(W,H)*.07):0;
+const set=(e,a,b,t,bg)=>e.style.cssText=`width:${a}px;height:${b}px;margin:${-b/2}px 0 0 ${-a/2}px;transform:${t};background:${bg}`;
+set(f[0],W,H,`translateZ(${D/2}px)`,fr?'#f7f3ea':'#fff');
+if(fr)f[0].style.cssText+=`;border:${B}px solid #0d0f0e;outline:1px solid #cdb07a;outline-offset:-1px;padding:${B*.8}px`;
+set(f[1],W,H,`rotateY(180deg) translateZ(${D/2}px)`,fr?'#2a221a':'#ddd8cb');
+set(f[2],D,H,`translateX(${-W/2}px) rotateY(-90deg)`,fr?'#1c1a15':'#bbb');
+set(f[3],D,H,`translateX(${W/2}px) rotateY(90deg)`,fr?'#3a3426':'#ccc');
+set(f[4],W,D,`translateY(${-H/2}px) rotateX(90deg)`,fr?'#55492f':'#eee');
+set(f[5],W,D,`translateY(${H/2}px) rotateX(-90deg)`,fr?'#12100c':'#aaa');
+const svg=[...document.querySelectorAll('#grid svg')].find(e=>e.getAttribute('aria-label')===$('design').value).cloneNode(true);
+svg.removeAttribute('role');svg.setAttribute('preserveAspectRatio','xMidYMid slice');f[0].replaceChildren(svg);pose()}
+c.querySelectorAll('.tg button').forEach(b=>b.onclick=()=>{const a=b.dataset.a;
+if(a==='move'){move=!move;b.setAttribute('aria-pressed',move);stage.style.touchAction=move?'none':'pan-y';return}
+if(a==='reset')home();else z=Math.max(.5,Math.min(6,z*(a==='in'?1.3:1/1.3)));pose()});
+stage.onpointerdown=e=>{last=[e.clientX,e.clientY];stage.setPointerCapture(e.pointerId)};
+stage.onpointermove=e=>{if(!last)return;const dx=e.clientX-last[0],dy=e.clientY-last[1];last=[e.clientX,e.clientY];
+if(move){x+=dx;y+=dy}else{ry+=dx*.6;rx=Math.max(-70,Math.min(70,rx-dy*.6))}pose()};
+stage.onpointerup=stage.onpointercancel=()=>last=null;
+stage.onkeydown=e=>{const d={ArrowLeft:-10,ArrowRight:10}[e.key];if(!d)return;e.preventDefault();e.stopPropagation();move?x+=d:ry+=d;pose()};
+home();return build});
+const all=()=>cards.forEach(b=>b());
+document.querySelectorAll('#kind button').forEach(b=>b.onclick=()=>{kind=b.dataset.k;document.querySelectorAll('#kind button').forEach(o=>o.setAttribute('aria-pressed',o===b));all()});
+$('design').addEventListener('change',all);['cw','ch','cu'].forEach(i=>$(i).addEventListener('input',all));$('grid').addEventListener('click',all);all()}
+</script>
+</body>
+</html>
